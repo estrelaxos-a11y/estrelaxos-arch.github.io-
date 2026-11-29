@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>estrelaxOS</title>
+
+    <meta name="google-site-verification" content="uyTOtFjKnejG_EcAsOhQqmzklQnj896v72BYmJDi1H8">
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="estrelaxOS es una distribución Linux chilena.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        #descargas {
+            background: white;
+            color: black;
+            border: 2px solid black;
+            padding: 30px;
+            text-align: center;
+            width: 460px;
+            max-width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-sizing: border-box;
+        }
+
+        #descargas:not([open]) {
+            display: none !important;
+        }
+
+        #descargas::backdrop {
+            background: rgba(0,0,0,0.45);
+        }
+
+        #descargas .opcion {
+            width: 100%;
+            padding: 20px 10px;
+            background: white;
+            color: black;
+            border: 2px solid black;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        #descargas .opcion:hover {
+            background: #eeeeee;
+        }
+
+        #descargas p {
+            font-size: 16px;
+            margin: 10px 0 25px;
+        }
+
+        #descargas .cerrar {
+            background: white;
+            color: black;
+            border: 2px solid black;
+            padding: 12px 25px;
+            cursor: pointer;
+        }
+
+        .boton-soporte {
+            display: block;
+            background: white;
+            color: black;
+            border: 2px solid black;
+            padding: 15px;
+            margin: 15px auto;
+            text-align: center;
+            text-decoration: none;
+            box-sizing: border-box;
+            cursor: pointer;
+        }
+
+        .boton-soporte:hover {
+            background: black;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html">
+        <svg viewBox="0 0 44 56"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2.5">
+            <path d="M2 19 L12 3 L22 19 L33 3 L42 19 V54 H2 Z M2 19 H42"/>
+        </svg>
+        estrelaxOS
+    </a>
+</header>
+
+<main>
+
+    <h1>descarga nuestra distribución linux :D</h1>
+
+    <div class="columns">
+
+        <section class="about">
+
+            <h2>¿qué es estrelaxOS?</h2>
+
+            <p>
+                estrelaxOS es una distribución de Linux chilena.
+                Nuestra versión 1.0 está basada en Ubuntu y
+                Gaming Edition 0.2 está basada en CachyOS
+                (Arch Linux).
+            </p>
+
+            <h2>¿para qué sirve estrelaxOS?</h2>
+
+            <p>
+                Está diseñado para jugar y revivir
+                computadoras del año 2013.
+            </p>
+
+            <h2>¿quién fue el fundador?</h2>
+
+            <p>El fundador fue Bernard Silva.</p>
+
+            <h2>¿es fácil instalar estrelaxOS?</h2>
+
+            <p>
+                Está diseñado para tener una instalación sencilla.
+            </p>
+
+        </section>
+
+        <section class="actions">
+
+            <button class="big download"
+                onclick="document.getElementById('descargas').showModal()">
+                descargar
+            </button>
+
+            <p>
+                todavía estamos creando estrelaxOS
+                y estrelax Mobile
+            </p>
+
+            <a class="big donate"
+               href="https://www.flow.cl/btn.php?token=s6e139b2f71a3bddc4fef63ba34413fd19502fe1"
+               target="_blank"
+               rel="noopener noreferrer">
+                dónanos :D
+            </a>
+
+            <button onclick="window.location.href='wallpapers.html'">
+                publicar fondo de pantalla
+            </button>
+            
+        </section>
+
+        <section class="founders">
+
+            creado por el fundador
+
+            <div class="signature">
+                bernard silva
+            </div>
+
+        </section>
+
+    </div>
+
+</main>
+
+<footer>
+
+    <a href="versions.html">
+        versiones de estrelaxOS
+    </a>
+
+    <a href="support.html">
+        soporte de estrelaxOS
+    </a>
+
+    <a href="forum.html?v=4">
+        foro de estrelaxOS
+    </a>
+
+    <div>
+        ¿tienes alguna duda? contáctanos a
+        <br>
+
+        <a href="mailto:estrelaxossupport@gmail.com">
+            estrelaxossupport@gmail.com
+        </a>
+    </div>
+
+</footer>
+
+<dialog id="descargas">
+
+    <h2>elige tu sistema operativo</h2>
+
+    <button class="opcion"
+        onclick="window.location.href='versions.html'">
+        estrelaxOS
+    </button>
+
+    <p>
+        Solo para laptops y computadoras.
+        Consulta las versiones disponibles.
+    </p>
+
+    <button class="opcion"
+        onclick="window.location.href='mobile.html'">
+        estrelax Mobile
+    </button>
+
+    <p>Solo para celulares y tablets</p>
+
+    <hr>
+
+    <h3>¿problemas al arrancar?</h3>
+
+    <p>
+        Si estrelaxOS tarda demasiado en iniciar,
+        muestra una pantalla negra o se queda cargando,
+        consulta nuestras instrucciones.
+    </p>
+
+    <a class="boton-soporte" href="soporte.html">
+        solucionar problemas de arranque
+    </a>
+
+    <button class="cerrar"
+        onclick="document.getElementById('descargas').close()">
+        cerrar
+    </button>
+
+</dialog>
+
+<a href="https://mega.nz/file/i5BkzQIT#y8JBFlNj4fpnqVy2uRsoWHasxn7T6qQmffqN4BLL8JQ"
+   target="_blank"
+   rel="noopener noreferrer"
+   style="
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 340px;
+    max-width: 100%;
+    min-height: 65px;
+    margin: 20px auto;
+    padding: 8px;
+    background: white;
+    color: black;
+    border: 2px solid black;
+    border-radius: 0;
+    font-size: 20px;
+    text-decoration: none;
+    text-align: center;
+    box-sizing: border-box;
+">
+    siempre haremos estas promesas :D
+</a>
+
+</body>
+</html>
